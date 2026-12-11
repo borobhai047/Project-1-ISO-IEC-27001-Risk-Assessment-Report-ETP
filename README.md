@@ -1,3 +1,26 @@
+# ISO/IEC 27001 Risk Assessment
+
+**Endpoint Technologies PLC · Security engineering case study 01**
+
+Risk identification and treatment planning in a simulated enterprise.
+
+> Educational simulation; not a production deployment, independent audit or certification claim.
+
+## Evidence and deliverables
+
+- [Endpoint Technologies PLC ISO 27001 Risk Assessment.xlsx](Endpoint%20Technologies%20PLC%20ISO%2027001%20Risk%20Assessment.xlsx)
+- [ISO_IEC 27001 Risk Assessment Report (EndPoint Technologies PLC).pdf](ISO_IEC%2027001%20Risk%20Assessment%20Report%20(EndPoint%20Technologies%20PLC).pdf)
+
+## Case study series
+
+[01 · ISO/IEC 27001 Risk Assessment](https://github.com/borobhai047/Project-1-ISO-IEC-27001-Risk-Assessment-Report-ETP) · [02 · NIST CSF Mapping & Maturity Assessment](https://github.com/borobhai047/Project-2-nist-csf-mapping-ETP) · [03 · Secure Enterprise Network Design](https://github.com/borobhai047/Project-3-Secure-Network-Design-Implementation-of-ETP) · [04 · Enterprise Vulnerability Assessment](https://github.com/borobhai047/Project-4---ETP-Vulnerability-Assessment-)
+
+[Professional portfolio](https://github.com/borobhai047) · [NexaBank flagship project](https://github.com/borobhai047/NexaBank-Enterprise-Network)
+
+---
+
+## Original project documentation
+
 
 ## 🚀 Key Highlights
 
